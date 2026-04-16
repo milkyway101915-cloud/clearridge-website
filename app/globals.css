@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-nearblack font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-7 py-3.5 bg-forest text-white font-sans font-semibold text-base rounded-sm
+           hover:bg-forest-light transition-all duration-200 ease-in-out
+           focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2
+           active:scale-[0.98] shadow-md hover:shadow-lg;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-7 py-3.5 border-2 border-forest text-forest font-sans font-semibold text-base rounded-sm
+           hover:bg-forest hover:text-white transition-all duration-200 ease-in-out
+           focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2
+           active:scale-[0.98];
+  }
+
+  .btn-white {
+    @apply inline-flex items-center justify-center px-7 py-3.5 bg-white text-forest font-sans font-semibold text-base rounded-sm
+           hover:bg-cream transition-all duration-200 ease-in-out
+           focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-forest
+           active:scale-[0.98] shadow-md hover:shadow-lg;
+  }
+
+  .section-heading {
+    @apply font-serif text-3xl md:text-4xl lg:text-5xl text-nearblack leading-tight;
+  }
+
+  .section-subheading {
+    @apply font-serif text-xl md:text-2xl text-nearblack leading-snug;
+  }
+
+  .prose-brand {
+    @apply text-base md:text-lg text-gray-600 leading-relaxed font-sans;
+  }
+
+  .card {
+    @apply bg-white border border-gray-100 rounded-sm shadow-sm hover:shadow-md transition-shadow duration-200 p-6;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-sm text-nearblack font-sans text-sm
+           focus:outline-none focus:ring-2 focus:ring-forest focus:border-transparent
+           placeholder:text-gray-400 bg-white transition-all duration-150;
+  }
+}
