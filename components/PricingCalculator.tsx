@@ -155,13 +155,18 @@ const RECURRING: RecurringService[] = [
   {
     id: 'social-extra',
     label: 'Additional Platform (Social)',
-    description: 'Already on a social plan and need to add another platform? Add it here.',
+    description: 'Already on a social plan and need to add another platform? Pick the tier that matches your plan.',
     flat: true,
     tiers: [
       {
         label: 'Content Only +',
         price: 100,
-        description: 'Add one more platform to your Content Only plan at $100/mo per platform.',
+        description: 'Add one more platform to your Content Only plan at $100/mo per platform. We create everything — you post it.',
+      },
+      {
+        label: 'Full Management +',
+        price: 200,
+        description: 'Add one more platform to your Full Management plan at $200/mo per platform. We create, post, and engage — fully handled.',
       },
     ],
   },
