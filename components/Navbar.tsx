@@ -9,7 +9,6 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/services', label: 'Services' },
   { href: '/about', label: 'About' },
-  { href: '/shop', label: 'Shop' },
   { href: '/contact', label: 'Contact' },
 ]
 
@@ -40,7 +39,6 @@ export default function Navbar() {
       )}
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        {/* Logo */}
         <Link
           href="/"
           className={clsx(
@@ -51,7 +49,6 @@ export default function Navbar() {
           Clearridge<span className="text-forest">.</span>
         </Link>
 
-        {/* Desktop nav */}
         <ul className="hidden md:flex items-center gap-8">
           {navLinks.map(({ href, label }) => (
             <li key={href}>
@@ -72,7 +69,6 @@ export default function Navbar() {
           ))}
         </ul>
 
-        {/* Desktop CTA */}
         <div className="hidden md:block">
           <Link
             href="/contact"
@@ -87,7 +83,6 @@ export default function Navbar() {
           </Link>
         </div>
 
-        {/* Mobile menu button */}
         <button
           className={clsx(
             'md:hidden p-2 rounded-sm transition-colors',
@@ -120,7 +115,6 @@ export default function Navbar() {
         </button>
       </nav>
 
-      {/* Mobile menu */}
       <div
         className={clsx(
           'md:hidden bg-white border-t border-gray-100 overflow-hidden transition-all duration-300',

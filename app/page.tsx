@@ -22,12 +22,12 @@ const services = [
   {
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z" />
       </svg>
     ),
-    title: 'AI Systems & Chatbots',
+    title: 'Social Media Management',
     description:
-      'Intelligent automations and AI assistants that handle inquiries, capture leads, and free up your time 24/7.',
+      'From content creation to full account management — we keep your social presence active, consistent, and growing every month.',
   },
   {
     icon: (
@@ -42,12 +42,12 @@ const services = [
   {
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
       </svg>
     ),
-    title: 'Growth Strategy',
+    title: 'AI Chatbots',
     description:
-      'Monthly strategy calls and a clear digital roadmap — so you always know what&apos;s next and why it matters.',
+      'A 24/7 assistant trained on your business — answers questions, captures leads, and frees up your time around the clock.',
   },
 ]
 
@@ -70,28 +70,7 @@ const process = [
   {
     num: '04',
     title: 'Grow Together',
-    body: 'Ongoing SEO, AI optimization, and strategy support to make sure your investment keeps compounding.',
-  },
-]
-
-const testimonials = [
-  {
-    quote:
-      'Clearridge delivered exactly what we needed — a professional site that actually generates leads. The whole process was refreshingly straightforward.',
-    name: 'Sarah M.',
-    title: 'Owner, Harborview Salon',
-  },
-  {
-    quote:
-      'The AI chatbot they built for us has captured more leads in two months than we got all of last year. Game changer.',
-    name: 'David K.',
-    title: 'Director, Chesapeake Home Services',
-  },
-  {
-    quote:
-      'Finally a digital agency that speaks plain English. Malachi took the time to understand our business and it shows in the results.',
-    name: 'Rachel T.',
-    title: 'Co-Founder, Orchard Hill Bakery',
+    body: 'Ongoing SEO, social media, and strategy support to make sure your investment keeps compounding.',
   },
 ]
 
@@ -100,7 +79,6 @@ export default function HomePage() {
     <>
       {/* ── HERO ──────────────────────────────────────────────── */}
       <section className="relative min-h-screen flex items-center">
-        {/* Background image */}
         <div className="absolute inset-0 z-0">
           <Image
             src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920&q=80"
@@ -128,8 +106,7 @@ export default function HomePage() {
             </h1>
 
             <p className="font-sans text-lg sm:text-xl text-white/80 leading-relaxed mb-10 max-w-2xl">
-              Clearridge Digital builds websites and AI systems for local businesses that are ready
-              to grow — without the jargon, the runaround, or the oversized agency bill.
+              Clearridge Digital builds websites, manages social media, and handles your digital presence — so you can focus on running your business.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -143,9 +120,9 @@ export default function HomePage() {
 
             <div className="mt-14 flex flex-wrap gap-8">
               {[
-                { stat: '50+', label: 'Projects Delivered' },
-                { stat: '100%', label: 'Client Retention' },
+                { stat: 'Maryland', label: 'Built & Based Here' },
                 { stat: '24hr', label: 'Response Time' },
+                { stat: 'No', label: 'Long-Term Contracts' },
               ].map(({ stat, label }) => (
                 <div key={label}>
                   <p className="font-serif text-3xl font-bold text-white">{stat}</p>
@@ -156,7 +133,6 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Scroll indicator */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
           <svg className="w-6 h-6 text-white/40" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
@@ -199,7 +175,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── NATURE ACCENT / MISSION ──────────────────────────────── */}
+      {/* ── MISSION ──────────────────────────────────────────────── */}
       <section className="relative py-28 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
@@ -218,7 +194,7 @@ export default function HomePage() {
             &ldquo;Every local business deserves a professional digital presence — not just the ones with big budgets.&rdquo;
           </blockquote>
           <p className="font-sans text-base text-white/70 leading-relaxed max-w-2xl mx-auto mb-10">
-            We started Clearridge because we were tired of watching great local businesses get priced out of good digital work. We built a firm that does the same quality work as the big agencies — at prices that make sense for Main Street.
+            We started Clearridge because we were tired of watching great local businesses get priced out of good digital work. We do the same quality work as the big agencies — at prices that make sense for Main Street.
           </p>
           <Link href="/about" className="btn-white">
             Our Story →
@@ -253,33 +229,27 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── TESTIMONIALS ──────────────────────────────────────── */}
+      {/* ── FIRST CLIENT CTA ──────────────────────────────────── */}
       <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-xl mx-auto mb-14">
-            <p className="font-sans text-sm font-semibold text-forest uppercase tracking-widest mb-3">
-              Client Results
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-forest/5 border border-forest/20 rounded-sm p-12 text-center">
+            <p className="font-sans text-sm font-semibold text-forest uppercase tracking-widest mb-4">
+              Now Taking New Clients
             </p>
-            <h2 className="section-heading">What our clients say.</h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {testimonials.map(({ quote, name, title }) => (
-              <div key={name} className="card border-gray-100 flex flex-col">
-                <div className="flex gap-0.5 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <svg key={i} className="w-4 h-4 text-amber-400 fill-amber-400" viewBox="0 0 24 24">
-                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                    </svg>
-                  ))}
-                </div>
-                <p className="font-sans text-sm text-gray-600 leading-relaxed flex-1 italic">&ldquo;{quote}&rdquo;</p>
-                <div className="mt-5 pt-5 border-t border-gray-100">
-                  <p className="font-sans text-sm font-semibold text-nearblack">{name}</p>
-                  <p className="font-sans text-xs text-gray-500">{title}</p>
-                </div>
-              </div>
-            ))}
+            <h2 className="font-serif text-3xl sm:text-4xl text-nearblack mb-5">
+              Be one of our first clients in Maryland.
+            </h2>
+            <p className="font-sans text-base text-gray-600 leading-relaxed max-w-2xl mx-auto mb-8">
+              We&apos;re actively working with local businesses in the Owings Mills area and beyond. If you want a team that&apos;s hungry, fast, and personally invested in your results — let&apos;s talk. No pitch, no pressure, just an honest conversation about what your business actually needs.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link href="/contact" className="btn-primary text-base px-9 py-4">
+                Book a Free Discovery Call
+              </Link>
+              <Link href="/services" className="btn-outline text-base px-9 py-4">
+                View Pricing First
+              </Link>
+            </div>
           </div>
         </div>
       </section>

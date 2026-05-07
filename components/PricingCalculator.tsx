@@ -17,49 +17,49 @@ const ONE_TIME: OneTimeItem[] = [
   {
     id: 'starter',
     label: 'Starter Website',
-    description: '4 pages — perfect for new businesses getting online',
+    description: '4 pages — perfect for new businesses getting online fast. Includes home, about, services, and contact.',
     price: 700,
     type: 'toggle',
   },
   {
     id: 'professional',
     label: 'Professional Website',
-    description: '8 pages — ideal for growing businesses',
+    description: '8 pages — ideal for growing businesses that need more room to tell their story and convert visitors.',
     price: 1200,
     type: 'toggle',
   },
   {
     id: 'premium',
     label: 'Premium Website',
-    description: '10+ pages — full-featured flagship site',
+    description: '10+ pages — a full-featured flagship site built to dominate your local market online.',
     price: 2000,
     type: 'toggle',
   },
   {
     id: 'extra-pages',
     label: 'Additional Pages',
-    description: '$150 each — added to any website package',
+    description: 'Need more than your package includes? Add as many pages as you need at $150 each.',
     price: 150,
     type: 'quantity',
   },
   {
     id: 'chatbot',
     label: 'AI Chatbot Setup',
-    description: 'Custom AI assistant trained on your business',
-    price: 300,
+    description: 'A 24/7 assistant trained on your business — answers questions, captures leads, and frees up your time around the clock.',
+    price: 250,
     type: 'toggle',
   },
   {
-    id: 'consulting',
-    label: 'Full AI Consulting Package',
-    description: 'Strategy, audit, and implementation roadmap',
-    price: 500,
+    id: 'course',
+    label: 'Digital Course — AI for Local Business',
+    description: 'Video lessons and downloadable PDF guides showing you exactly how to use AI to save time, cut costs, and grow faster. No tech background needed.',
+    price: 197,
     type: 'toggle',
   },
 ]
 
 // ── Monthly Recurring Services ───────────────────────────────────────
-type Tier = { label: string; price: number }
+type Tier = { label: string; price: number; description: string }
 type RecurringService = {
   id: string
   label: string
@@ -72,65 +72,132 @@ const RECURRING: RecurringService[] = [
   {
     id: 'hosting',
     label: 'Hosting & Maintenance',
-    description: 'Managed hosting, security updates, and uptime monitoring',
+    description: 'Your site stays fast, secure, and online — we handle the backend so you never have to think about it.',
     tiers: [
-      { label: 'Basic', price: 75 },
-      { label: 'Growth', price: 150 },
-      { label: 'Pro', price: 300 },
-    ],
-  },
-  {
-    id: 'ai-retainer',
-    label: 'AI Retainer',
-    description: 'Ongoing AI optimization, chatbot tuning, and new automation builds',
-    tiers: [
-      { label: 'Starter', price: 200 },
-      { label: 'Growth', price: 350 },
-      { label: 'Pro', price: 500 },
+      {
+        label: 'Basic',
+        price: 75,
+        description: 'Managed hosting, SSL certificate, monthly security updates, and uptime monitoring. Everything you need to stay online.',
+      },
+      {
+        label: 'Growth',
+        price: 150,
+        description: 'Everything in Basic plus monthly performance checks, core software updates, and priority response time when something needs fixing.',
+      },
+      {
+        label: 'Pro',
+        price: 300,
+        description: 'Everything in Growth plus weekly backups, advanced security monitoring, same-day response time, and a monthly site health report.',
+      },
     ],
   },
   {
     id: 'seo',
-    label: 'SEO',
-    description: 'Local and organic SEO — content, backlinks, and technical health',
+    label: 'Local SEO',
+    description: 'Show up when your neighbors search for what you do. The longer you invest in SEO, the harder it works.',
     tiers: [
-      { label: 'Starter', price: 300 },
-      { label: 'Growth', price: 500 },
+      {
+        label: 'Starter',
+        price: 300,
+        description: 'Google Business Profile optimization, on-page SEO fixes, local keyword targeting, and monthly reporting. Gets your foundation right.',
+      },
+      {
+        label: 'Growth',
+        price: 500,
+        description: 'Everything in Starter plus content creation, backlink building, competitor analysis, and technical SEO audits. This is the tier that compounds.',
+      },
     ],
   },
   {
-    id: 'social',
-    label: 'Social Content',
-    description: 'Branded social media content planned and scheduled monthly',
+    id: 'social-content',
+    label: 'Social Media — Content Only',
+    description: 'We create all the content. You post it. Graphics, captions, hashtags, and a monthly calendar — ready to go.',
     tiers: [
-      { label: 'Starter', price: 200 },
-      { label: 'Growth', price: 300 },
-      { label: 'Pro', price: 400 },
+      {
+        label: '1 Platform',
+        price: 150,
+        description: 'Full content creation for one platform — graphics, captions, and a monthly calendar. Everything optimized for that platform\'s algorithm.',
+      },
+      {
+        label: '2 Platforms',
+        price: 280,
+        description: 'Content creation for two platforms, each tailored to how that platform works. What wins on Instagram isn\'t what wins on Facebook.',
+      },
+      {
+        label: '3 Platforms',
+        price: 400,
+        description: 'Three platforms, all content handled. You review, approve, and post. We do everything else.',
+      },
+    ],
+  },
+  {
+    id: 'social-managed',
+    label: 'Social Media — Full Management',
+    description: 'We run your social media completely. Content, posting, engagement, and monthly reporting — all handled.',
+    tiers: [
+      {
+        label: '1 Platform',
+        price: 300,
+        description: 'Full management of one platform — content creation, posting on schedule, responding to comments and DMs, and monthly performance reporting.',
+      },
+      {
+        label: '2 Platforms',
+        price: 550,
+        description: 'Two platforms, fully handled. Consistent brand voice, consistent posting, consistent engagement. You stay focused on your business.',
+      },
+      {
+        label: '3 Platforms',
+        price: 750,
+        description: 'Three platforms running on autopilot. We create, post, engage, and report — every month, every platform.',
+      },
+    ],
+  },
+  {
+    id: 'social-extra',
+    label: 'Additional Platform (Social)',
+    description: 'Already on a social plan and need to add another platform? Add it here.',
+    flat: true,
+    tiers: [
+      {
+        label: 'Content Only +',
+        price: 100,
+        description: 'Add one more platform to your Content Only plan at $100/mo per platform.',
+      },
     ],
   },
   {
     id: 'strategy',
     label: 'Strategy Calls',
-    description: 'Monthly 1-on-1 strategy session with Malachi',
+    description: 'One focused hour every month with Malachi — reviewing what\'s working, what\'s not, and what moves to make next.',
     flat: true,
-    tiers: [{ label: 'Monthly', price: 150 }],
+    tiers: [
+      {
+        label: 'Monthly',
+        price: 150,
+        description: 'A 1-on-1 call every month with Malachi. No generic advice — everything specific to your business, your market, and your goals.',
+      },
+    ],
   },
   {
     id: 'saas',
     label: 'SaaS License',
-    description: 'Access to Clearridge proprietary tools and dashboards',
+    description: 'Early access to Clearridge-built tools and dashboards built specifically for local businesses.',
     flat: true,
-    tiers: [{ label: 'Monthly', price: 49 }],
+    tiers: [
+      {
+        label: 'Founding Member',
+        price: 49,
+        description: 'Get first access to proprietary tools as we build them. Founding members lock in this rate permanently as the toolkit expands.',
+      },
+    ],
   },
 ]
 
 export default function PricingCalculator() {
-  // One-time state
   const [selectedOne, setSelectedOne] = useState<Set<string>>(new Set())
   const [quantities, setQuantities] = useState<Record<string, number>>({})
-
-  // Recurring state — null = not selected, number = tier index
   const [selectedRecurring, setSelectedRecurring] = useState<Record<string, number | null>>({})
+  const [expandedTier, setExpandedTier] = useState<string | null>(null)
 
   const toggleOne = (id: string) => {
     setSelectedOne((prev) => {
@@ -154,7 +221,6 @@ export default function PricingCalculator() {
     }))
   }
 
-  // Totals
   const oneTimeTotal = ONE_TIME.reduce((sum, item) => {
     if (item.type === 'toggle' && selectedOne.has(item.id)) return sum + item.price
     if (item.type === 'quantity') return sum + item.price * (quantities[item.id] ?? 0)
@@ -162,7 +228,6 @@ export default function PricingCalculator() {
   }, 0)
 
   const recurringSelectedCount = Object.values(selectedRecurring).filter((v) => v !== null).length
-
   const recurringRaw = RECURRING.reduce((sum, svc) => {
     const tierIdx = selectedRecurring[svc.id]
     if (tierIdx == null) return sum
@@ -174,6 +239,7 @@ export default function PricingCalculator() {
 
   return (
     <div className="space-y-12">
+
       {/* ── One-Time Services ── */}
       <section>
         <div className="mb-6">
@@ -190,7 +256,8 @@ export default function PricingCalculator() {
               <div
                 key={item.id}
                 className={clsx(
-                  'border rounded-sm p-4 transition-all duration-150 cursor-pointer select-none',
+                  'border rounded-sm p-4 transition-all duration-150 select-none',
+                  isToggle && 'cursor-pointer',
                   active
                     ? 'border-forest bg-forest/5 shadow-sm'
                     : 'border-gray-200 bg-white hover:border-gray-300'
@@ -228,7 +295,6 @@ export default function PricingCalculator() {
                   </div>
                 </div>
 
-                {/* Quantity controls */}
                 {item.type === 'quantity' && (
                   <div className="mt-3 flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
                     <span className="font-sans text-xs text-gray-600">Quantity:</span>
@@ -254,7 +320,6 @@ export default function PricingCalculator() {
           })}
         </div>
 
-        {/* One-time subtotal */}
         <div className={clsx(
           'mt-5 flex items-center justify-between px-5 py-4 bg-nearblack text-white rounded-sm transition-opacity',
           oneTimeTotal === 0 ? 'opacity-40' : 'opacity-100'
@@ -279,26 +344,58 @@ export default function PricingCalculator() {
 
             return (
               <div key={svc.id} className="border border-gray-200 rounded-sm p-4 bg-white">
-                <div className="mb-3">
+                <div className="mb-1">
                   <p className="font-sans text-sm font-semibold text-nearblack">{svc.label}</p>
-                  <p className="font-sans text-xs text-gray-500 mt-0.5">{svc.description}</p>
+                  <p className="font-sans text-xs text-gray-500 mt-0.5 mb-3">{svc.description}</p>
                 </div>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-col gap-2">
                   {svc.tiers.map((tier, idx) => {
                     const active = selectedTierIdx === idx
+                    const isExpanded = expandedTier === `${svc.id}-${idx}`
+
                     return (
-                      <button
+                      <div
                         key={tier.label}
-                        onClick={() => setTier(svc.id, idx)}
                         className={clsx(
-                          'px-4 py-2 rounded-sm border text-xs font-sans font-semibold transition-all duration-150',
-                          active
-                            ? 'bg-forest border-forest text-white shadow-sm'
-                            : 'border-gray-200 text-gray-700 hover:border-forest hover:text-forest'
+                          'border rounded-sm transition-all duration-150',
+                          active ? 'border-forest bg-forest/5' : 'border-gray-200'
                         )}
                       >
-                        {tier.label} — ${tier.price}/mo
-                      </button>
+                        <div className="flex items-center justify-between gap-2 p-3">
+                          <button
+                            onClick={() => setTier(svc.id, idx)}
+                            className={clsx(
+                              'flex items-center gap-2 flex-1 text-left',
+                            )}
+                          >
+                            <div className={clsx(
+                              'w-4 h-4 rounded-full border-2 flex-shrink-0 flex items-center justify-center transition-colors',
+                              active ? 'border-forest bg-forest' : 'border-gray-300'
+                            )}>
+                              {active && <div className="w-1.5 h-1.5 rounded-full bg-white" />}
+                            </div>
+                            <span className={clsx(
+                              'font-sans text-sm font-semibold',
+                              active ? 'text-forest' : 'text-nearblack'
+                            )}>
+                              {tier.label} — ${tier.price}/mo
+                            </span>
+                          </button>
+                          <button
+                            onClick={() => setExpandedTier(isExpanded ? null : `${svc.id}-${idx}`)}
+                            className="font-sans text-xs text-gray-400 hover:text-forest transition-colors flex-shrink-0 underline underline-offset-2"
+                          >
+                            {isExpanded ? 'less' : "what's included"}
+                          </button>
+                        </div>
+                        {isExpanded && (
+                          <div className="px-3 pb-3">
+                            <p className="font-sans text-xs text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
+                              {tier.description}
+                            </p>
+                          </div>
+                        )}
+                      </div>
                     )
                   })}
                 </div>
@@ -307,7 +404,6 @@ export default function PricingCalculator() {
           })}
         </div>
 
-        {/* Bundle discount notice */}
         {bundleDiscount && (
           <div className="mt-4 flex items-center gap-3 px-4 py-3 bg-green-50 border border-green-200 rounded-sm">
             <svg className="w-4 h-4 text-green-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
@@ -319,7 +415,6 @@ export default function PricingCalculator() {
           </div>
         )}
 
-        {/* Recurring subtotal */}
         <div className={clsx(
           'mt-4 rounded-sm overflow-hidden transition-opacity',
           recurringTotal === 0 ? 'opacity-40' : 'opacity-100'
@@ -333,7 +428,10 @@ export default function PricingCalculator() {
                 </span>
               )}
             </div>
-            <span className="font-serif text-2xl font-bold">${recurringTotal.toLocaleString()}<span className="text-base font-sans font-normal">/mo</span></span>
+            <span className="font-serif text-2xl font-bold">
+              ${recurringTotal.toLocaleString()}
+              <span className="text-base font-sans font-normal">/mo</span>
+            </span>
           </div>
         </div>
       </section>

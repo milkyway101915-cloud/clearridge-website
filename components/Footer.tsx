@@ -4,7 +4,6 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/services', label: 'Services' },
   { href: '/about', label: 'About' },
-  { href: '/shop', label: 'Shop' },
   { href: '/contact', label: 'Contact' },
 ]
 
@@ -23,7 +22,7 @@ export default function Footer() {
             </p>
             <div className="space-y-1">
               <p className="font-sans text-sm text-gray-400">Owings Mills, MD</p>
-              <a
+              
                 href="mailto:malachi@clearridgedigital.com"
                 className="font-sans text-sm text-sage hover:text-white transition-colors"
               >

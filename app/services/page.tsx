@@ -6,7 +6,7 @@ import PricingCalculator from '@/components/PricingCalculator'
 export const metadata: Metadata = {
   title: 'Services & Pricing',
   description:
-    'Transparent, flat-rate pricing for websites, AI chatbots, SEO, and monthly digital services. Use our interactive calculator to build your custom package.',
+    'Transparent, flat-rate pricing for websites, social media, SEO, AI chatbots, and more. Build your custom package with our interactive calculator.',
 }
 
 const included = [
@@ -100,7 +100,7 @@ export default function ServicesPage() {
               },
               {
                 q: 'Can I start with a small package and upgrade later?',
-                a: 'Absolutely. Most clients start with a Starter or Professional site and add SEO or an AI chatbot once they see results. Everything is designed to grow with you.',
+                a: 'Absolutely. Most clients start with a Starter or Professional site and add SEO or social media once they see results. Everything is designed to grow with you.',
               },
               {
                 q: 'What does the monthly hosting include?',
@@ -109,6 +109,14 @@ export default function ServicesPage() {
               {
                 q: 'Is there a contract for monthly services?',
                 a: 'No long-term contracts. Monthly services renew month-to-month. We earn your business every month — not through fine print.',
+              },
+              {
+                q: 'How does social media management work?',
+                a: 'You choose content-only (we create, you post) or full management (we run everything). Pricing is per platform so you only pay for what you actually need.',
+              },
+              {
+                q: 'What is the Digital Course?',
+                a: 'A practical video and PDF course built for local business owners covering how to use AI tools to save time, cut costs, and grow faster. No tech background needed — just a willingness to learn.',
               },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white border border-gray-200 rounded-sm p-6">
