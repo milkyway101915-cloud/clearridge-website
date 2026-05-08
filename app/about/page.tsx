@@ -11,17 +11,17 @@ const values = [
   {
     title: 'Clarity',
     description:
-      'I never want you to feel confused about what we're doing or why. Every conversation should leave you feeling more confident, not less. If I can't explain it in plain English, I haven't done my job.',
+      "I never want you to feel confused about what we're doing or why. Every conversation should leave you feeling more confident, not less. If I can't explain it in plain English, I haven't done my job.",
   },
   {
     title: 'Elevation',
     description:
-      'I'm not interested in checking boxes or doing "good enough" work. Every project should meaningfully raise the bar for your business — something you're proud to show off.',
+      `I'm not interested in checking boxes or doing "good enough" work. Every project should meaningfully raise the bar for your business — something you're proud to show off.`,
   },
   {
     title: 'Genuine Help',
     description:
-      'If a simpler solution will serve you better, that's what I'll recommend — even if it means less money for me. I'm here to help your business grow, not to sell you things you don't need.',
+      "If a simpler solution will serve you better, that's what I'll recommend — even if it means less money for me. I'm here to help your business grow, not to sell you things you don't need.",
   },
 ]
 
