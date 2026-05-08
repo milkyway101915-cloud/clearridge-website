@@ -72,10 +72,7 @@ export default function AboutPage() {
           </div>
 
           <div className="flex flex-wrap gap-3 mt-10">
-            <Link href="/contact" className="btn-primary">
-              Book a Call with Malachi
-            </Link>
-            <Link href="/services" className="btn-outline">
+            <Link href="/services" className="btn-primary">
               View Services
             </Link>
           </div>
